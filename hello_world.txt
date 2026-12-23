@@ -1,2 +1,3 @@
 This is my first file on my first repository.
 I am so excited.
+git status
